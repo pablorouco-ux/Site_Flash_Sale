@@ -1,39 +1,38 @@
-SKU;Descripcion Revista;Marca;Categoria;Stock;Vos Pagas;Puntos
-275577;Tododia Crema de Manos Frutos Rojos 50 ml;NATURA;Cuerpo;63479;4636;3
-148506;Kaiak Clasico Eau de Toilette Masculino 25 ml;NATURA;Perfumeria;54364;11128;7
-148507;Kaiak Clasico Eau de Toilette Masculino 25 ml;NATURA;Perfumeria;40182;11128;7
-100679;Tododia Spray Desodorante Perfumado Ciruela y Flor de Vainilla 200 ml;NATURA;Perfumeria;19804;16198;10
-194795;Kaiak Sonar Shampoo Cabello y Cuerpo 100 ml;NATURA;Perfumeria;25463;1641;1
-134679;Tododia Crema Hidratante Flor de Manzana 50 ml;NATURA;Cuerpo;20361;4636;3
-152289;Tododia Spray Hidratante Prebiótico Flor de Jengibre 100 ml;NATURA;Cuerpo;19532;9324;5
-116860;Tododia Hidratante Corporal Nuez Pecán 80 ml;NATURA;Cuerpo;18002;2499;1
-275578;Ekos Fluido de Masaje Maracuyá 100 g;NATURA;Cuerpo;4326;7194;4
-206753;Kaiak Clasico Femenino Hidratante Corporal 100 ml;NATURA;Cuerpo;17059;5197;3
-275611;Tododia Hidratante Corporal Bifásico Fresa y Vainilla 250 g;NATURA;Cuerpo;12803;12640;7
-106496;Nature Crema Hidratante Corporal 125 ml;NATURA;Cuerpo;12439;4361;3
-174917;Essencial Floral Eau de Parfum 25 ml;NATURA;Perfumeria;10774;18101;11
-139961;Humor Meu Primeiro Gel de Baño Iluminador 75 ml;NATURA;Cuerpo;10681;8699;5
-209221;Ekos Fluido de Masaje Maracuyá 40 g;NATURA;Cuerpo;10600;3952;2
-170992;Mi Primer Humor Crema de Manos 40 g;NATURA;Cuerpo;68758;3709;2
-223328;Tododia Hidratante Corporal Flor de Durazno y Jazmín 400 ml;NATURA;Cuerpo;9020;11249;7
-95807;Aguas Colonia Lirio 150 ml;NATURA;Perfumeria;8718;15683;9
-194812;Humor Propio Hidratante Corporal 120 ml;NATURA;Cuerpo;7040;6250;4
-169529;Kaiak Kit Eau de Toilette Clásico, Aventura y Vital 3 x 25 ml;NATURA;Perfumeria;6347;30603;18
-170970;Sr. N Nox Eau de Toilette 100 ml;NATURA;Perfumeria;5850;23594;14
-177162;Luna Liberdade Hidratante Corporal 300 ml;NATURA;Cuerpo;5069;12570;7
-174621;Ekos Breu Branco Hidratante Corporal 250 ml;NATURA;Cuerpo;4146;8316;5
-129916;Tododia Desodorante Roll-On Avellana y Cassis 70 ml;NATURA;Desodorante;33275;4094;2
-179464;Tododia Hidratante para Pies Manzanilla y Lavanda 50 ml;NATURA;Cuerpo;6383;4620;3
-176904;Kaiak Urbe Crema para Barba Multifunción Pre y Post Afeitado 50 ml;NATURA;Barba;59997;4760;3
-122617;Tododia Jab�n Li�quido Exfoliante Mora Roja y Jabuticaba 100 g;NATURA;Jabones;38450;3234;2
-95937;Tododia Crema de Manos Cereza y Avellana 50 ml;NATURA;Cuerpo;32895;4620;3
-148880;Kaiak Urbe Gel de Ba�o 100 g;NATURA;Cuerpo;30416;3360;2
-140916;Ekos Spray para Ambientes Maracuyá 150 ml;NATURA;Otros;18156;19200;11
-275582;Ekos Bruma Hidratante Açaí 100 ml;NATURA;Cuerpo;24077;11424;7
-146425;Ekos Aceite Trifasico Corporal Açaí 100 ml;NATURA;Aceite;15879;12348;7
-89185;Homem Essence Eau de Parfum 25 ml;NATURA;Perfumeria;8885;18535;11
-197203;Essencial Sentir Eau de Parfum Masculino 25 ml;NATURA;Perfumeria;8483;23705;14
-193486;Luna Girl Eau de Toilette 25 ml;NATURA;Perfumeria;2292;17215;10
-203466;Tododia Trio Hidratantes 3x100ml;NATURA;Cuerpo;12989;10900;5
-199862;Regalo Kaiak Clasico Masc;NATURA;Perfumeria;8923;10900;5
-179256;Tododia Jabones en forma Corazon 4x90g;NATURA;Jabones;23383;10900;5
+﻿SKU,Descripcion Revista,Marca,Categoria,Stock,Vos Pagas,Puntos
+275577,Tododia Crema de Manos Frutos Rojos 50 ml,NATURA,Cuerpo,56041,4636,3
+148506,Kaiak Clásico Eau de Toilette Masculino 25 ml,NATURA,Perfumería,41616,11128,7
+148507,Kaiak Clásico Eau de Toilette Femenino 25 ml,NATURA,Perfumería,17942,11128,7
+100679,Tododia Spray Desodorante Perfumado Ciruela y Flor de Vainilla 200 ml,NATURA,Perfumería,23176,16198,10
+194795,Kaiak Sonar Shampoo Cabello y Cuerpo 100 ml,NATURA,Perfumería,12638,1641,1
+134679,Tododia Crema Hidratante Flor de Manzana 50 ml,NATURA,Cuerpo,15340,4636,3
+152289,Tododia Spray Hidratante Prebiótico Flor de Jengibre 100 ml,NATURA,Cuerpo,15559,9324,5
+116860,Tododia Hidratante Corporal Nuez Pecán 80 ml,NATURA,Cuerpo,3579,2499,1
+275578,Ekos Fluido de Masaje Maracuyá 100 g,NATURA,Cuerpo,31931,7194,4
+206753,Kaiak Clásico Femenino Hidratante Corporal 100 ml,NATURA,Cuerpo,11372,5197,3
+275611,Tododia Hidratante Corporal Bifásico Fresa y Vainilla 250 g,NATURA,Cuerpo,9682,12640,7
+106496,Nature Crema Hidratante Corporal 125 ml,NATURA,Cuerpo,8493,4361,3
+174917,Essencial Floral Eau de Parfum 25 ml,NATURA,Perfumería,1143,18101,11
+139961,Humor Meu Primeiro Gel de Baño Iluminador 75 ml,NATURA,Cuerpo,8360,8699,5
+209221,Ekos Fluido de Masaje Maracuyá 40 g,NATURA,Cuerpo,1716,3952,2
+170992,Mi Primer Humor Crema de Manos 40 g,NATURA,Cuerpo,55208,3709,2
+223328,Tododia Hidratante Corporal Flor de Durazno y Jazmín 400 ml,NATURA,Cuerpo,-2056,11249,7
+95807,Águas Colonia Lirio 150 ml,NATURA,Perfumería,6485,15683,9
+194812,Humor Propio Hidratante Corporal 120 ml,NATURA,Cuerpo,0,6250,4
+169529,"Kaiak Kit Eau de Toilette Clásico, Aventura y Vital 3 x 25 ml",NATURA,Perfumería,0,30603,18
+170970,Sr. N Nox Eau de Toilette 100 ml,NATURA,Perfumería,4353,23594,14
+177162,Luna Liberdade Hidratante Corporal 300 ml,NATURA,Cuerpo,0,12570,7
+174621,Ekos Breu Branco Hidratante Corporal 250 ml,NATURA,Cuerpo,544,8316,5
+129916,Tododia Desodorante Roll-On Avellana y Cassis 70 ml,NATURA,Desodorante,15903,4094,2
+179464,Tododia Hidratante para Pies Manzanilla y Lavanda 50 ml,NATURA,Cuerpo,2878,4620,3
+176904,Kaiak Urbe Crema para Barba Multifunción Pre y Post Afeitado 50 ml,NATURA,Barba,56414,4760,3
+122617,Tododia Jabón Líquido Exfoliante Mora Roja y Jabuticaba 100 g,NATURA,Jabones,38437,3234,2
+95937,Tododia Crema de Manos Cereza y Avellana 50 ml,NATURA,Cuerpo,24977,4620,3
+148880,Kaiak Urbe Gel de Baño 100 g,NATURA,Cuerpo,26392,3360,2
+140916,Ekos Spray para Ambientes Maracuyá 150 ml,NATURA,Otros,17546,19200,11
+275582,Ekos Bruma Hidratante Açaí 100 ml,NATURA,Cuerpo,21521,11424,7
+146425,Ekos Aceite Trifásico Corporal Açaí 100 ml,NATURA,Aceite,13433,12348,7
+89185,Homem Essence Eau de Parfum 25 ml,NATURA,Perfumería,5041,18535,11
+197203,Essencial Sentir Eau de Parfum Masculino 25 ml,NATURA,Perfumería,6006,23705,14
+203466,Tododia Trio Hidratantes 3x100ml,NATURA,Cuerpo,9341,10900,5
+199862,Regalo Kaiak Clasico Masc,NATURA,Perfumería,0,10900,5
+179256,Tododia Jabones en forma Corazon 4x90g,NATURA,Jabones,20491,10900,5
